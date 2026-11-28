@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#6365FF">
+  <meta name="description" content="Carte de visite numérique UBIXEL">
+  <title>Carte professionnelle | UBIXEL</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="page">
+    <header class="brand">
+      <img id="logo" src="assets/logo.png" alt="Logo UBIXEL" onerror="this.style.display='none'">
+      <div class="brand-name">UBIXEL</div>
+      <div class="tagline">L'innovation sans limites</div>
+    </header>
+
+    <section class="profile">
+      <div class="eyebrow">CARTE DE VISITE NUMÉRIQUE</div>
+      <h1 id="person-name">Chargement…</h1>
+      <p id="title-fr" class="title-fr"></p>
+      <p id="title-en" class="title-en"></p>
+      <p id="location" class="location"></p>
+    </section>
+
+    <section class="actions" aria-label="Actions de contact">
+      <div class="action-card">
+        <button class="main-action" id="phone-toggle" type="button">☎ Contacter par téléphone <span>＋</span></button>
+        <div class="sub-actions hidden" id="phone-options">
+          <a id="call-link">Appeler directement</a>
+          <a id="sms-link">Envoyer un SMS</a>
+          <a id="whatsapp-link" target="_blank" rel="noopener">Contacter sur WhatsApp</a>
+        </div>
+      </div>
+
+      <a class="main-action single" id="email-link">✉ Contacter par e-mail <span>↗</span></a>
+      <a class="main-action single" id="website-link" target="_blank" rel="noopener">⌂ Découvrir UBIXEL <span>↗</span></a>
+    </section>
+
+    <button class="save-button" id="save-contact" type="button">＋ Enregistrer le contact</button>
+
+    <section class="social-section">
+      <h2>Retrouvez UBIXEL</h2>
+      <div class="socials" id="socials"></div>
+    </section>
+
+    <footer>© <span id="year"></span> UBIXEL · L'innovation sans limites</footer>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
