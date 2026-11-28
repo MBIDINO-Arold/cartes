@@ -65,7 +65,7 @@ def generer_carte_collaborateur(collaborateur: dict, url_base_site: str):
 
 if __name__ == "__main__":
     # Remplacez par l'URL gratuite obtenue sur GitHub Pages / Netlify / Cloudflare Pages
-    URL_HEBERGEMENT_GRATUIT = "https://mbidino-arold.github.io/cartes"
+    URL_HEBERGEMENT_GRATUIT = "https://cartes.ubixel.com"
 
     equipe = [
         {
